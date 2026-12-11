@@ -34,7 +34,7 @@ ALLOWED_HOSTS = [
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    'https://anchundia-luis.onrender.com',
+    'https://acebo-jeffrey.onrender.com',
 ]
 # Application definition
 
